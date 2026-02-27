@@ -1,0 +1,50 @@
+{
+  "best_metric": 4.982560157775879,
+  "best_model_checkpoint": "C:\\Users\\suman\\OneDrive\\Desktop\\LLM_Fine_Tune\\models\\fine_tuned\\checkpoint-18",
+  "epoch": 1.0,
+  "eval_steps": 500,
+  "global_step": 18,
+  "is_hyper_param_search": false,
+  "is_local_process_zero": true,
+  "is_world_process_zero": true,
+  "log_history": [
+    {
+      "epoch": 0.2777777777777778,
+      "grad_norm": 13.003249168395996,
+      "learning_rate": 1.814814814814815e-05,
+      "loss": 5.7913,
+      "step": 5
+    },
+    {
+      "epoch": 0.5555555555555556,
+      "grad_norm": 13.09124755859375,
+      "learning_rate": 1.6296296296296297e-05,
+      "loss": 5.5045,
+      "step": 10
+    },
+    {
+      "epoch": 0.8333333333333334,
+      "grad_norm": 13.48837661743164,
+      "learning_rate": 1.4444444444444446e-05,
+      "loss": 5.4493,
+      "step": 15
+    },
+    {
+      "epoch": 1.0,
+      "eval_loss": 4.982560157775879,
+      "eval_runtime": 0.4873,
+      "eval_samples_per_second": 8.208,
+      "eval_steps_per_second": 4.104,
+      "step": 18
+    }
+  ],
+  "logging_steps": 5,
+  "max_steps": 54,
+  "num_input_tokens_seen": 0,
+  "num_train_epochs": 3,
+  "save_steps": 500,
+  "total_flos": 571586641920.0,
+  "train_batch_size": 2,
+  "trial_name": null,
+  "trial_params": null
+}
